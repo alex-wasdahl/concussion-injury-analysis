@@ -1,0 +1,9 @@
+{
+  "tags": [
+    "data-analysis",
+    "machine-learning",
+    "regression",
+    "sports-injury"
+  ],
+  "idea": "Analyze this concussion dataset, and build a model in order to extract which features that affect the length of the injury (games missed)."
+}
